@@ -1,0 +1,20 @@
+{
+  "name": "コロの大冒険 〜鬼むずの旅〜",
+  "short_name": "コロの大冒険",
+  "description": "鬼むず横スクロールアクション！コロを操って全3ステージを突破せよ！",
+  "start_url": "./",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#0D0D2B",
+  "theme_color": "#0D0D2B",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["games"],
+  "lang": "ja"
+}

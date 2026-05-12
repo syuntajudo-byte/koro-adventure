@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="80" fill="#0D0D2B"/>
+  <circle cx="60" cy="60" r="3" fill="white" opacity="0.6"/>
+  <circle cx="130" cy="30" r="2" fill="white" opacity="0.5"/>
+  <circle cx="400" cy="50" r="2.5" fill="white" opacity="0.7"/>
+  <circle cx="460" cy="90" r="2" fill="white" opacity="0.4"/>
+  <circle cx="90" cy="150" r="1.5" fill="white" opacity="0.5"/>
+  <circle cx="440" cy="160" r="2" fill="white" opacity="0.6"/>
+  <circle cx="350" cy="25" r="1.5" fill="white" opacity="0.4"/>
+  <rect x="56" y="385" width="400" height="36" rx="6" fill="#6B3A2A"/>
+  <rect x="56" y="385" width="400" height="7" fill="#27AE60"/>
+  <rect x="56" y="385" width="400" height="4" fill="#2ECC71"/>
+  <circle cx="256" cy="298" r="72" fill="#FF6535"/>
+  <ellipse cx="252" cy="316" rx="40" ry="50" fill="#FFB89A"/>
+  <rect x="194" y="218" width="124" height="44" rx="10" fill="#2C3E50"/>
+  <rect x="216" y="178" width="80" height="48" rx="10" fill="#2C3E50"/>
+  <text x="256" y="222" font-size="30" text-anchor="middle" fill="#FFD700" font-family="serif">★</text>
+  <ellipse cx="278" cy="286" rx="24" ry="28" fill="white"/>
+  <ellipse cx="234" cy="286" rx="24" ry="28" fill="white"/>
+  <circle cx="283" cy="291" r="15" fill="#1a1a2e"/>
+  <circle cx="239" cy="291" r="15" fill="#1a1a2e"/>
+  <circle cx="290" cy="284" r="6" fill="white"/>
+  <circle cx="246" cy="284" r="6" fill="white"/>
+  <ellipse cx="318" cy="315" rx="20" ry="16" fill="rgba(255,110,60,0.45)"/>
+  <ellipse cx="194" cy="315" rx="20" ry="16" fill="rgba(255,110,60,0.45)"/>
+  <rect x="196" y="362" width="48" height="56" rx="14" fill="#2C3E50"/>
+  <rect x="268" y="362" width="48" height="56" rx="14" fill="#2C3E50"/>
+  <text x="256" y="464" font-size="26" text-anchor="middle" fill="#FFD700" font-family="serif" font-weight="bold">コロの大冒険</text>
+</svg>
