@@ -1143,6 +1143,18 @@ function draw(){
   }
 }
 
+// ─── URL PARAM AUTO-START ────────────────────────────────────────────────────
+(function() {
+  const p = new URLSearchParams(location.search);
+  if (p.get('autostart') === '1') {
+    nPlayers = Math.min(parseInt(p.get('players') || '1', 10), 2);
+    curLevel = Math.min(parseInt(p.get('level') || '0', 10), LEVELS.length - 1);
+    totalTime = 0;
+    loadLevel(curLevel);
+    state = 'PLAYING';
+  }
+})();
+
 // ─── LOOP ────────────────────────────────────────────────────────────────────
 (function loop(){requestAnimationFrame(loop);update();draw();})();
 
